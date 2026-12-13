@@ -1,0 +1,16 @@
+{
+  "classes": [
+    "Ambient Electronic",
+    "Chip Music",
+    "IDM",
+    "Indie-Rock",
+    "Punk"
+  ],
+  "mean": -37.5496940612793,
+  "std": 14.896547317504883,
+  "sample_rate": 22050,
+  "chunk_seconds": 3,
+  "n_fft": 2048,
+  "hop_length": 512,
+  "n_mels": 128
+}
